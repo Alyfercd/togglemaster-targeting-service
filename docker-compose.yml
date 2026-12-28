@@ -1,0 +1,7 @@
+services:
+    targeting-service:
+        build:
+            context: .
+            dockerfile: Dockerfile
+        ports:
+          - 8003:8003
