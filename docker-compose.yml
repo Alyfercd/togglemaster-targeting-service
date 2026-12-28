@@ -3,5 +3,16 @@ services:
         build:
             context: .
             dockerfile: Dockerfile
+        env_file:
+          - .env.local
         ports:
           - 8003:8003
+        networks:
+          - postgres_default
+          - togglemaster_network
+
+networks:
+  postgres_default:
+    external: true
+  togglemaster_network:
+    external: false

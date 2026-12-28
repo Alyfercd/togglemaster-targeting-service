@@ -1,0 +1,69 @@
+# Python - Cache e bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Build e distribuição
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Linters e análise de código
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# Logs
+*.log
+logs/
+
+# Credenciais e certificados
+.aws/
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# IDEs e editores
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+*.bak
