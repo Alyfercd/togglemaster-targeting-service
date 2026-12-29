@@ -9,10 +9,10 @@ services:
           - 8003:8003
         networks:
           - postgres_default
-          - togglemaster_network
+          - togglemaster-network
 
 networks:
   postgres_default:
     external: true
-  togglemaster_network:
-    external: false
+  togglemaster-network:
+    external: true
